@@ -11,3 +11,4 @@
 - [Simple PubMed MCP](https://github.com/andybrandt/mcp-simple-pubmed) - Minimalist MCP server for querying PubMed database, enabling easy access for medical AI agents. ([Read more](../details/simple-pubmed-mcp.md)) `PubMed` `Biomedical` `Literature`
 
 [⬅ Back to the full list](../README.md) · 6 items · [Browse on the website](https://mcpserver.ever.works)
+- [GLP1Prices.co](https://github.com/founden-bot/glp1-price-index) - Hosted, keyless remote MCP server (`https://glp1prices.co/api/mcp`) serving daily US GLP-1 cash prices (tirzepatide, semaglutide, Zepbound cash vials by dose), 30 verified HSA/FSA clinics, and 89 primary-source 2027 US insurance/Medicaid coverage policies.
